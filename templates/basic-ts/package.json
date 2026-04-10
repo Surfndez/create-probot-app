@@ -16,7 +16,7 @@
     "test": "jest"
   },
   "dependencies": {
-    "probot": "^11.0.1"
+    "probot": "^14.3.2"
   },
   "devDependencies": {
     "@types/jest": "^26.0.19",
